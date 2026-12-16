@@ -1,10 +1,11 @@
 
+https://discord.gg/UdWzk7rUtD
+# 2026: Compatible with 1.0.0!!!  
+Just missing categories. So everything is slapped into one tab, sorry. <p>  
+   
+Kinda/sorta working on it :)
+<br>
 
- 
-# VALKEA v3.0.0 - !!! Bog Witch !!!   
-   
-   
-# READ!!! THIS MOD NOW HAS A DEPENDANCY ON JOTUNN (JVL). SINCE THE CHANGE PLEASE BACK UP YOUR WORLD FIRST JUST TO BE SAFE!!!  
 <br>
 
 
